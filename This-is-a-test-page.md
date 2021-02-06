@@ -1,5 +1,4 @@
-
-# This is the main header
+## This is an H2 Header
 
 This is an image:
 
